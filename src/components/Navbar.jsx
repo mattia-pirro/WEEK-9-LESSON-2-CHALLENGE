@@ -1,5 +1,5 @@
-import { Component } from "react"
-import { Container, Nav, Navbar } from "react-bootstrap"
+import { Component } from "react";
+import { Container, Nav, Navbar } from "react-bootstrap";
 
 class MyNavbar extends Component {
   render() {
